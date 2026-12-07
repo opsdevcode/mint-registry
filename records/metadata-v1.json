@@ -1,0 +1,138 @@
+{
+  "artifacts": [
+    {
+      "conformance": {
+        "boundDigest": "sha256:1cf952cceb4fec8008b42b5a6e12e1f604d24dec37fcbcb7371dfc7eb3a3a35d",
+        "digestField": "artifactDigest",
+        "notSecurityGuarantee": true,
+        "profile": "mint-integration-conformance/v0",
+        "reportUrl": null,
+        "status": "passed"
+      },
+      "identity": "local.sandbox.ensure_marker",
+      "listing": {
+        "maintainerOptIn": false,
+        "marketplace": "deferred"
+      },
+      "maintainers": [
+        {"github": "erskaggs", "role": "owner"}
+      ],
+      "publisherId": "publisher:opsdevcode",
+      "sponsor": null,
+      "support": {
+        "company": "opsdevcode",
+        "contact": "https://github.com/opsdevcode/mint-integration-local/issues",
+        "notVendorEndorsement": true,
+        "scope": "best-effort integration wheel; not a Mint vendor warranty"
+      },
+      "targetSystem": {
+        "kinds": ["local.sandbox", "sandbox"],
+        "mintProtocol": "v1alpha1"
+      }
+    },
+    {
+      "conformance": {
+        "boundDigest": "sha256:2307ee7cb58229851b42b02408bb7eb5d9ce3b2878153e6b620a8e54a0c9a0e5",
+        "digestField": "artifactDigest",
+        "notSecurityGuarantee": true,
+        "profile": "mint-integration-conformance/v0",
+        "reportUrl": null,
+        "status": "passed"
+      },
+      "identity": "repo.github.plan",
+      "listing": {
+        "maintainerOptIn": false,
+        "marketplace": "deferred"
+      },
+      "maintainers": [
+        {"github": "erskaggs", "role": "owner"}
+      ],
+      "publisherId": "publisher:opsdevcode",
+      "sponsor": null,
+      "support": {
+        "company": "opsdevcode",
+        "contact": "https://github.com/opsdevcode/mint-integration-github/issues",
+        "notVendorEndorsement": true,
+        "scope": "plan-only github settings integration; execute refused"
+      },
+      "targetSystem": {
+        "kinds": ["repo.github"],
+        "mintProtocol": "v1alpha1"
+      }
+    },
+    {
+      "conformance": {
+        "boundDigest": "sha256:0000000000000000000000000000000000000000000000000000000000000001",
+        "digestField": "artifactDigest",
+        "notSecurityGuarantee": true,
+        "profile": "mint-integration-conformance/v0",
+        "reportUrl": null,
+        "status": "fixture-only"
+      },
+      "identity": "synthetic.community.submit_drill",
+      "listing": {
+        "maintainerOptIn": false,
+        "marketplace": "fixture-only"
+      },
+      "maintainers": [
+        {"github": "synthetic-maintainer-alpha", "role": "owner"}
+      ],
+      "publisherId": "publisher:synthetic:test-alpha",
+      "sponsor": {
+        "company": "Synthetic Sponsor Co",
+        "scope": "fixture-only",
+        "url": "https://example.invalid/synthetic-sponsor"
+      },
+      "support": {
+        "company": "Synthetic Maintainer Alpha",
+        "contact": "https://github.com/opsdevcode/mint-registry/issues",
+        "notVendorEndorsement": true,
+        "scope": "fixture-only drill; not a listed integration"
+      },
+      "targetSystem": {
+        "kinds": ["local.sandbox"],
+        "mintProtocol": "v1alpha1"
+      }
+    }
+  ],
+  "disclaimers": {
+    "conformanceNotSecurity": true,
+    "supportNotEndorsement": true
+  },
+  "ownershipTransfers": [
+    {
+      "artifactIdentity": "synthetic.community.submit_drill",
+      "fromPublisherId": "publisher:synthetic:test-alpha",
+      "note": "Synthetic transfer documents maintainer workflow only. No marketplace listing.",
+      "status": "fixture-only",
+      "synthetic": true,
+      "toPublisherId": "publisher:synthetic:test-beta"
+    }
+  ],
+  "protocolVersion": "1",
+  "publishers": [
+    {
+      "displayName": "opsdevcode",
+      "github": "opsdevcode",
+      "id": "publisher:opsdevcode",
+      "kind": "organization",
+      "synthetic": false
+    },
+    {
+      "displayName": "Synthetic Test Publisher Alpha",
+      "id": "publisher:synthetic:test-alpha",
+      "kind": "synthetic",
+      "purpose": "Submission drill fixture only; never a production publisher.",
+      "synthetic": true
+    },
+    {
+      "displayName": "Synthetic Test Publisher Beta",
+      "id": "publisher:synthetic:test-beta",
+      "kind": "synthetic",
+      "purpose": "Ownership transfer drill fixture only.",
+      "synthetic": true
+    }
+  ],
+  "schema": "mint.registry-metadata/v1",
+  "version": "v1"
+}

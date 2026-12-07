@@ -33,6 +33,9 @@
     "releaseDownload": "https://github.com/opsdevcode/mint-registry/releases/download/{tag}/"
   },
   "hostedService": false,
+  "metadata": "records/metadata-v1.json",
+  "metadataProtocolVersion": "1",
+  "metadataSchema": "mint.registry-metadata/v1",
   "records": "records/v0.json",
   "schema": "mint.registry-index/v0",
   "version": "v0"
