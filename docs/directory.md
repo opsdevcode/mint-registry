@@ -1,8 +1,8 @@
 # Public `/integrations` directory fetch
 
-The language GitHub Pages site owns `/integrations` UI. This repository
-does not host a registry service, does not enable GitHub Pages, and
-does not rewrite that homepage.
+The company site owns the public UI at
+`https://opsdevco.de/integrations`. This repository does not host a
+registry service, does not enable GitHub Pages, and does not render HTML.
 
 Render the directory from **real verified records** in a GitHub Release
 snapshot. Anonymous HTTP. Pin a tag. Never `/releases/latest`, never
