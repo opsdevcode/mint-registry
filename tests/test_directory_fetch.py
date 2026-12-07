@@ -52,7 +52,8 @@ class DirectoryFetchTests(unittest.TestCase):
         text = DIRECTORY.read_text(encoding="utf-8")
         self.assertIn("/integrations", text)
         self.assertIn("v0.2.0-alpha.0", text)
-        self.assertIn("does not rewrite that homepage", text)
+        self.assertIn("opsdevco.de/integrations", text)
+        self.assertIn("does not render HTML", text)
         self.assertNotIn("mint apply", text.lower())
 
     def test_pages_role_stays_none(self) -> None:
