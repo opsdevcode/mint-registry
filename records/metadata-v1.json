@@ -62,6 +62,66 @@
     },
     {
       "conformance": {
+        "boundDigest": "sha256:6801f124e3d14c184af75fa1f8f61b9e4f5567deaf98f53309f1f13cd5a5b861",
+        "digestField": "artifactDigest",
+        "notSecurityGuarantee": true,
+        "profile": "mint-integration-conformance/v0",
+        "reportUrl": "https://github.com/opsdevcode/specmint-language/pull/63",
+        "status": "passed"
+      },
+      "identity": "observability.otel.query",
+      "listing": {
+        "maintainerOptIn": false,
+        "marketplace": "deferred"
+      },
+      "maintainers": [
+        {"github": "erskaggs", "role": "owner"}
+      ],
+      "publisherId": "publisher:opsdevcode",
+      "sponsor": null,
+      "support": {
+        "company": "opsdevcode",
+        "contact": "https://github.com/opsdevcode/mint-integration-observability-otel/issues",
+        "notVendorEndorsement": true,
+        "scope": "plan-only OTel metrics query; offline fixture evidence in specmint-language #63"
+      },
+      "targetSystem": {
+        "kinds": ["observability.otel.endpoint"],
+        "mintProtocol": "v1alpha1"
+      }
+    },
+    {
+      "conformance": {
+        "boundDigest": "sha256:afa65559e8e5008661a510356d826c0f075091838c6692319aecc14d29d28d24",
+        "digestField": "artifactDigest",
+        "notSecurityGuarantee": true,
+        "profile": "mint-integration-conformance/v0",
+        "reportUrl": null,
+        "status": "passed"
+      },
+      "identity": "infra.terraform.plan",
+      "listing": {
+        "maintainerOptIn": false,
+        "marketplace": "deferred"
+      },
+      "maintainers": [
+        {"github": "erskaggs", "role": "owner"}
+      ],
+      "publisherId": "publisher:opsdevcode",
+      "sponsor": null,
+      "support": {
+        "company": "opsdevcode",
+        "contact": "https://github.com/opsdevcode/mint-integration-terraform/issues",
+        "notVendorEndorsement": true,
+        "scope": "plan-only terraform workspace integration; execute refused"
+      },
+      "targetSystem": {
+        "kinds": ["infra.terraform.workspace"],
+        "mintProtocol": "v1alpha1"
+      }
+    },
+    {
+      "conformance": {
         "boundDigest": "sha256:0000000000000000000000000000000000000000000000000000000000000001",
         "digestField": "artifactDigest",
         "notSecurityGuarantee": true,

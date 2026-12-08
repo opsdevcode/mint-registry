@@ -33,6 +33,8 @@ class DirectoryFetchTests(unittest.TestCase):
         identities = {item["identity"] for item in index["entries"]}
         self.assertIn("local.sandbox.ensure_marker", identities)
         self.assertIn("repo.github.plan", identities)
+        self.assertIn("observability.otel.query", identities)
+        self.assertIn("infra.terraform.plan", identities)
 
     def test_index_declares_community_metadata(self) -> None:
         index = json.loads(INDEX.read_text(encoding="utf-8"))

@@ -24,6 +24,24 @@
       "origin": "github",
       "repository": "opsdevcode/mint-integration-github",
       "tag": "v0.3.0-alpha.1"
+    },
+    {
+      "artifactDigest": "sha256:6801f124e3d14c184af75fa1f8f61b9e4f5567deaf98f53309f1f13cd5a5b861",
+      "commit": "a77fcd4834698bd4a4dbd564ee8491dc73db9186",
+      "identity": "observability.otel.query",
+      "manifestDigest": "sha256:fc8138ac3265d9e292bee87bc366d673e30eb065c0cd8165faeecc03912a0a05",
+      "origin": "github",
+      "repository": "opsdevcode/mint-integration-observability-otel",
+      "tag": "v0.1.0-alpha.1"
+    },
+    {
+      "artifactDigest": "sha256:afa65559e8e5008661a510356d826c0f075091838c6692319aecc14d29d28d24",
+      "commit": "4c1d17723f330eb1c8c67eef0eec6c27f8f6b845",
+      "identity": "infra.terraform.plan",
+      "manifestDigest": "sha256:d7b4bebfa151f9ecc0f0e0922ebcd203f6d5dbfb6f3a51e5b0cf45af67f11bc1",
+      "origin": "github",
+      "repository": "opsdevcode/mint-integration-terraform",
+      "tag": "v0.1.0-alpha.1"
     }
   ],
   "fetch": {
