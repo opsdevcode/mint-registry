@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.0-alpha.0](https://github.com/opsdevcode/mint-registry/compare/v0.5.0-alpha.0...v0.6.0-alpha.0) (2026-12-08)
+
+
+### Features
+
+* **registry:** add repo.jenkins.plan capability records ([#13](https://github.com/opsdevcode/mint-registry/issues/13)) ([2716444](https://github.com/opsdevcode/mint-registry/commit/2716444e3af630a8a5032b55158971fbc9342d57))
+
 ## [0.5.0-alpha.0](https://github.com/opsdevcode/mint-registry/compare/v0.4.0-alpha.0...v0.5.0-alpha.0) (2026-12-08)
 
 
