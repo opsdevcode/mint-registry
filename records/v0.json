@@ -35,6 +35,12 @@
       "support": "full",
       "targetKinds": ["repo.gitlab"],
       "version": "v1alpha1"
+    },
+    {
+      "id": "repo.jenkins.plan",
+      "support": "full",
+      "targetKinds": ["repo.jenkins"],
+      "version": "v1alpha1"
     }
   ],
   "integrations": [
@@ -157,6 +163,7 @@
     {"fields": [["id", "string"]], "kind": "observability.otel.endpoint"},
     {"fields": [["owner", "string"], ["name", "string"]], "kind": "repo.github"},
     {"fields": [["id", "string"]], "kind": "repo.gitlab"},
+    {"fields": [["id", "string"]], "kind": "repo.jenkins"},
     {"fields": [["id", "string"]], "kind": "sandbox"}
   ],
   "version": "v0"
