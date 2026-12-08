@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0-alpha.0](https://github.com/opsdevcode/mint-registry/compare/v0.3.0-alpha.0...v0.4.0-alpha.0) (2026-12-08)
+
+
+### Features
+
+* **registry:** catalog otel and terraform plan integrations ([#8](https://github.com/opsdevcode/mint-registry/issues/8)) ([c8b7037](https://github.com/opsdevcode/mint-registry/commit/c8b70373260d649a7d2da2f9a9f05b1e26b432e2))
+
 ## [0.3.0-alpha.0](https://github.com/opsdevcode/mint-registry/compare/v0.2.0-alpha.0...v0.3.0-alpha.0) (2026-10-11)
 
 
