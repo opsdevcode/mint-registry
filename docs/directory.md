@@ -62,6 +62,11 @@ URLs instead; those remain canonical.
 
 Records schema: `schemas/mint.catalog-records.v0.json`.
 
+Optional community metadata: `records/metadata-v1.json`
+(`mint.registry-metadata/v1`). Show support company/scope and maintainers;
+never imply vendor endorsement. Marketplace listing stays deferred until
+verified artifact plus maintainer opt-in.
+
 ## What the language site must not do
 
 - Rewrite the docs homepage as the directory

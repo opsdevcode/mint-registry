@@ -7,7 +7,10 @@ import json
 import sys
 from pathlib import Path
 
+from registry_metadata import validate_metadata
+
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 FORBIDDEN_NAMES = {
     "Dockerfile",
     "docker-compose.yml",
@@ -87,9 +90,28 @@ def main() -> int:
     for schema_name in (
         "mint.catalog-records.v0.json",
         "mint.registry-index.v0.json",
+        "mint.registry-metadata.v1.json",
     ):
         if not (ROOT / "schemas" / schema_name).is_file():
             fail(f"missing schemas/{schema_name}")
+    metadata_rel = index.get("metadata")
+    if metadata_rel != "records/metadata-v1.json":
+        fail("index.json metadata must point at records/metadata-v1.json")
+    if index.get("metadataSchema") != "mint.registry-metadata/v1":
+        fail("index.json metadataSchema must be mint.registry-metadata/v1")
+    if index.get("metadataProtocolVersion") != "1":
+        fail("index.json metadataProtocolVersion must be 1")
+    metadata_path = ROOT / str(metadata_rel)
+    if not metadata_path.is_file():
+        fail(f"missing {metadata_rel}")
+    metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+    walk_keys(metadata)
+    for doc_name in ("docs/community-metadata.md", "docs/maintainer-lifecycle.md"):
+        if not (ROOT / doc_name).is_file():
+            fail(f"missing {doc_name}")
+    meta_errors = validate_metadata(metadata, records)
+    if meta_errors:
+        fail("; ".join(meta_errors))
     integrations = records.get("integrations")
     if not isinstance(integrations, list) or len(integrations) < 2:
         fail("records/v0.json needs official local and github integrations")
