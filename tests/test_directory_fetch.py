@@ -33,6 +33,14 @@ class DirectoryFetchTests(unittest.TestCase):
         identities = {item["identity"] for item in index["entries"]}
         self.assertIn("local.sandbox.ensure_marker", identities)
         self.assertIn("repo.github.plan", identities)
+        self.assertIn("observability.otel.query", identities)
+        self.assertIn("infra.terraform.plan", identities)
+
+    def test_index_declares_community_metadata(self) -> None:
+        index = json.loads(INDEX.read_text(encoding="utf-8"))
+        self.assertEqual(index.get("metadataSchema"), "mint.registry-metadata/v1")
+        metadata_path = ROOT / index["metadata"]
+        self.assertTrue(metadata_path.is_file())
 
     def test_index_entries_match_verified_records(self) -> None:
         index = json.loads(INDEX.read_text(encoding="utf-8"))

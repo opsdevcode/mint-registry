@@ -58,6 +58,9 @@
       "type": "object"
     },
     "hostedService": {"const": false},
+    "metadata": {"type": "string"},
+    "metadataProtocolVersion": {"type": "string"},
+    "metadataSchema": {"type": "string"},
     "records": {"const": "records/v0.json"},
     "schema": {"const": "mint.registry-index/v0"},
     "version": {"const": "v0"}

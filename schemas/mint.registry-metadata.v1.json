@@ -1,0 +1,169 @@
+{
+  "$id": "mint.registry-metadata/v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Community registry metadata: publishers, maintainers, support, optional sponsor, per-artifact conformance bound to digest. Metadata only; no install or execute.",
+  "properties": {
+    "artifacts": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "conformance": {
+            "additionalProperties": false,
+            "properties": {
+              "boundDigest": {
+                "pattern": "^sha256:[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "digestField": {"enum": ["artifactDigest", "manifestDigest"]},
+              "notSecurityGuarantee": {"const": true},
+              "profile": {"type": "string"},
+              "reportUrl": {"type": ["string", "null"]},
+              "status": {"enum": ["passed", "failed", "not-run", "fixture-only"]}
+            },
+            "required": [
+              "boundDigest",
+              "digestField",
+              "notSecurityGuarantee",
+              "profile",
+              "status"
+            ],
+            "type": "object"
+          },
+          "deprecated": {"type": "boolean"},
+          "identity": {"type": "string"},
+          "listing": {
+            "additionalProperties": false,
+            "properties": {
+              "maintainerOptIn": {"type": "boolean"},
+              "marketplace": {"enum": ["deferred", "none", "fixture-only"]}
+            },
+            "required": ["maintainerOptIn", "marketplace"],
+            "type": "object"
+          },
+          "maintainers": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "github": {"type": "string"},
+                "role": {"enum": ["owner", "maintainer"]}
+              },
+              "required": ["github", "role"],
+              "type": "object"
+            },
+            "minItems": 1,
+            "type": "array"
+          },
+          "publisherId": {"type": "string"},
+          "sponsor": {
+            "oneOf": [
+              {"type": "null"},
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "company": {"type": "string"},
+                  "scope": {"type": "string"},
+                  "url": {"type": "string"}
+                },
+                "required": ["company"],
+                "type": "object"
+              }
+            ]
+          },
+          "support": {
+            "additionalProperties": false,
+            "properties": {
+              "company": {"type": "string"},
+              "contact": {"type": "string"},
+              "notVendorEndorsement": {"const": true},
+              "scope": {"type": "string"}
+            },
+            "required": ["company", "notVendorEndorsement", "scope"],
+            "type": "object"
+          },
+          "targetSystem": {
+            "additionalProperties": false,
+            "properties": {
+              "kinds": {"items": {"type": "string"}, "minItems": 1, "type": "array"},
+              "mintProtocol": {"type": "string"}
+            },
+            "required": ["kinds", "mintProtocol"],
+            "type": "object"
+          }
+        },
+        "required": [
+          "conformance",
+          "identity",
+          "listing",
+          "maintainers",
+          "publisherId",
+          "support",
+          "targetSystem"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "disclaimers": {
+      "additionalProperties": false,
+      "properties": {
+        "conformanceNotSecurity": {"const": true},
+        "supportNotEndorsement": {"const": true}
+      },
+      "required": ["conformanceNotSecurity", "supportNotEndorsement"],
+      "type": "object"
+    },
+    "ownershipTransfers": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "artifactIdentity": {"type": "string"},
+          "effective": {"type": "string"},
+          "fromPublisherId": {"type": "string"},
+          "note": {"type": "string"},
+          "status": {"enum": ["proposed", "completed", "fixture-only"]},
+          "synthetic": {"const": true},
+          "toPublisherId": {"type": "string"}
+        },
+        "required": [
+          "artifactIdentity",
+          "fromPublisherId",
+          "status",
+          "synthetic",
+          "toPublisherId"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "protocolVersion": {"const": "1"},
+    "publishers": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "displayName": {"type": "string"},
+          "github": {"type": "string"},
+          "id": {"pattern": "^publisher:", "type": "string"},
+          "kind": {"enum": ["organization", "individual", "synthetic"]},
+          "purpose": {"type": "string"},
+          "synthetic": {"type": "boolean"}
+        },
+        "required": ["displayName", "id", "kind", "synthetic"],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "schema": {"const": "mint.registry-metadata/v1"},
+    "version": {"const": "v1"}
+  },
+  "required": [
+    "artifacts",
+    "disclaimers",
+    "protocolVersion",
+    "publishers",
+    "schema",
+    "version"
+  ],
+  "type": "object"
+}

@@ -5,7 +5,13 @@ Static community catalog for Mint integrations.
 This repository is JSON only. There is no server, database, credential
 store, or hosted registry service. Discovery does not install or execute.
 
-Records use `mint.catalog-records/v0`. Official GitHub Release
+Records use `mint.catalog-records/v0`. Community publisher metadata
+uses optional `mint.registry-metadata/v1` (`records/metadata-v1.json`).
+See [docs/community-metadata.md](docs/community-metadata.md) and
+[maintainer lifecycle](docs/maintainer-lifecycle.md). Support labels are
+not vendor endorsement; conformance pass is not a security guarantee.
+
+Official GitHub Release
 coordinates for `mint-integration-local` and `mint-integration-github`
 include artifact digest, manifest digest, tag, and commit SHA.
 
