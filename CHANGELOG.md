@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.0-alpha.0](https://github.com/opsdevcode/mint-registry/compare/v0.4.0-alpha.0...v0.5.0-alpha.0) (2026-12-08)
+
+
+### Features
+
+* **mint:** gitlab plugin wheel and registry ([#10](https://github.com/opsdevcode/mint-registry/issues/10)) ([c7a7a8d](https://github.com/opsdevcode/mint-registry/commit/c7a7a8d1cf2d98c8b847a17cfc4385e0ac5b1ac6))
+* **mint:** gitlab plugin wheel and registry ([#12](https://github.com/opsdevcode/mint-registry/issues/12)) ([10ee932](https://github.com/opsdevcode/mint-registry/commit/10ee932d7844080ba1d072ba32c07368ede1be7f))
+
 ## [0.4.0-alpha.0](https://github.com/opsdevcode/mint-registry/compare/v0.3.0-alpha.0...v0.4.0-alpha.0) (2026-12-08)
 
 
