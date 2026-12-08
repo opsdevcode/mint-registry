@@ -42,6 +42,15 @@
       "origin": "github",
       "repository": "opsdevcode/mint-integration-terraform",
       "tag": "v0.1.0-alpha.1"
+    },
+    {
+      "artifactDigest": "sha256:fd28d528e7270d5c8c85ab6164449cfe2f7b622d4d1a04d99d85602f3865dc0c",
+      "commit": "2142ecc0100a8f05654344b526c3fa1625e6516c",
+      "identity": "repo.gitlab.plan",
+      "manifestDigest": "sha256:2040cdb01f68abc14238f932cb8cff69c83ff54451dfd921f21cd9b283c5ff3f",
+      "origin": "github",
+      "repository": "opsdevcode/mint-integration-gitlab",
+      "tag": "v0.1.0-alpha.1"
     }
   ],
   "fetch": {

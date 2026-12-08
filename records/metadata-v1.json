@@ -92,6 +92,36 @@
     },
     {
       "conformance": {
+        "boundDigest": "sha256:fd28d528e7270d5c8c85ab6164449cfe2f7b622d4d1a04d99d85602f3865dc0c",
+        "digestField": "artifactDigest",
+        "notSecurityGuarantee": true,
+        "profile": "mint-integration-conformance/v0",
+        "reportUrl": null,
+        "status": "passed"
+      },
+      "identity": "repo.gitlab.plan",
+      "listing": {
+        "maintainerOptIn": false,
+        "marketplace": "deferred"
+      },
+      "maintainers": [
+        {"github": "erskaggs", "role": "owner"}
+      ],
+      "publisherId": "publisher:opsdevcode",
+      "sponsor": null,
+      "support": {
+        "company": "opsdevcode",
+        "contact": "https://github.com/opsdevcode/mint-integration-gitlab/issues",
+        "notVendorEndorsement": true,
+        "scope": "plan-only gitlab ci integration; execute refused"
+      },
+      "targetSystem": {
+        "kinds": ["repo.gitlab"],
+        "mintProtocol": "v1alpha1"
+      }
+    },
+    {
+      "conformance": {
         "boundDigest": "sha256:afa65559e8e5008661a510356d826c0f075091838c6692319aecc14d29d28d24",
         "digestField": "artifactDigest",
         "notSecurityGuarantee": true,
